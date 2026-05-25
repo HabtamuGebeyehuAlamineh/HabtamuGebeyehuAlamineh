@@ -25,7 +25,7 @@ Hi! I'm Habtamu, an applied microeconomist. I study entrepreneurship, innovation
 
 ## 🌍 Education
 
-- **Ph.D. in Economics**, Universities of Siena, Florence & Pisa, Italy (2022–Present)  
+- **Ph.D. in Economics**, Universities of Siena, Florence & Pisa, Italy (2022–2026)  
 - **MSc in Applied Management**, University of Pécs, Hungary (2019–2021)
 - **Higher Diploma in Teaching in Higher Education**, Ethiopia (2018-2019) 
 - **MBA in Management**, Addis Ababa University, Ethiopia (2015–2017)  
